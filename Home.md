@@ -16,3 +16,5 @@ The MCU of the Arduino communicates with the FPGA through its SPI interface.
 
 The FPGA logics is designed in VHDL. The MCU is programmed in C++ (Arduino IDE).
 
+## General architecture
+![Global block diagram](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/GlobalBlockDiagram.png)
