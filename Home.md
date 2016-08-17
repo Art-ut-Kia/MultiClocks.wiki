@@ -1,4 +1,4 @@
-# ** Welcome to the MultiClock wiki! **
+# ** Welcome to the MultiClocks wiki! **
 
 This generator produces 8 logical rectangular signals.
 Each signal is tunable for two of its characteristics:
