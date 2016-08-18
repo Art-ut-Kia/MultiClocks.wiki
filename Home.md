@@ -32,4 +32,3 @@ FPGA logics is organized as 8 clock generators chanels plus an SPI interface.
 Each clock generator channel is made of:
 - one 32-bit conter that counts from 0 to N (N is tunable from 2 to 2^32-1
 - one comparator 
-- 
