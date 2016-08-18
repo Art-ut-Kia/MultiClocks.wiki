@@ -9,7 +9,7 @@ The counters that generate the signals are 32-bit wide.
 The slowest frequency achievable is therefore 100MHz/2^32 = 0.023Hz (period = 43 seconds).
 The fastest is 50MHz.
 
-HMI (Human-Machine Interface) for the tuning of the signals characteristics (period & duty-cycle) is based on a 2x16 LCD associated to a rotary encoder.
+HMI (Human-Machine Interface) for the tuning of the signals characteristics (period & duty-cycle) is based on a 2x16 LCD associated with a rotary encoder.
 The tunings are also achievable with a serial interface.
 Both tunings (manual and via serial interface) are managed by an Arduino UNO R3.
 The MCU of the Arduino communicates with the FPGA via an SPI bus (Serial Peripheral Interface).
