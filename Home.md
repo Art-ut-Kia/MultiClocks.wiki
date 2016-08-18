@@ -11,7 +11,7 @@ The fastest is 50MHz.
 
 HMI (Human-Machine Interface) for the tuning of the signals characteristics (period & duty-cycle) is based on a 2x16 LCD associated with a rotary encoder.
 The tunings are also achievable with a serial interface.
-Both tunings (manual and via serial interface) are managed by an Arduino UNO R3.
+Both tunings (manual and via the serial interface) are managed by an Arduino UNO R3.
 The MCU of the Arduino communicates with the FPGA via an SPI bus (Serial Peripheral Interface).
 
 The FPGA logics is designed in VHDL. The MCU is programmed in C++ (Arduino IDE).
