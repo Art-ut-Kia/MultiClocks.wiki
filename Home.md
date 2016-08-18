@@ -19,7 +19,7 @@ The FPGA logics is designed in VHDL. The MCU is programmed in C++ (Arduino IDE).
 
 ## General architecture
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/GlobalBlockDiagram.png" width="300">
-<img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/Componants.png" width="500">
+<img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/Components.png" width="300">
 
 ## FPGA logics
 ![FPGA logics](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/FPGA_Logics.png)
