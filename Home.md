@@ -41,3 +41,5 @@ The SPI interface is made of:
 
 Each time a 5-byte SPI message reception is completed (i.e. on the rising edge of the SS signal), the 4 LSBs of the 1st byte are decoded to generate 16 exclusive signals that act as enable inputs for the 32-bit D-registers.
 The effect is that the relevant 32-bit D-register is commanded to store the data present in the latest 4 bytes of the message.
+
+[FPGA detailed design](https://github.com/Art-ut-Kia/MultiClocks/wiki/FPGA-logics-detailed-design)
