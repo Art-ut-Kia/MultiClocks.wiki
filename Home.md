@@ -1,4 +1,4 @@
-# ** Welcome to the MultiClocks wiki! **
+# MultiClocks : explainations
 
 This generator produces 8 logical rectangular signals.
 Each signal is tunable for two of its characteristics:
@@ -20,6 +20,11 @@ The FPGA logics is designed in VHDL. The MCU is programmed in C++ (Arduino IDE).
 ## General architecture
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/GlobalBlockDiagram.png" width="300">
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/Components.png" width="360">
+MultiClocks is made of 4 subassemblies:
+- the FPGA that implements mainly 8 counters
+- the MCU module (Arduino) that implements the HMI software
+- a 2x16 LCD that displays the current settings of the selected clock channel
+- a rotary encoder that permits to navigate the settings menu
 
 ## FPGA logics
 ![FPGA logics](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/FPGA_Logics.png)
