@@ -39,5 +39,5 @@ The SPI interface is made of:
 - One 40-bit (5-byte) deep serial to parallel shift register (shifting occurs at each rising edge of SCK signal);
 - One 4 to 16 decoder.
 
-Each time a 5-byte SPI message is received, the 4 LSBs of the 1st byte are decoded to generate 16 exclusive signals that act as enable inputs for the 32-bit D-registers.
+Each time a 5-byte SPI message reception is completed (i.e. on the rising edge of the SS signal), the 4 LSBs of the 1st byte are decoded to generate 16 exclusive signals that act as enable inputs for the 32-bit D-registers.
 The effect is that the relevant 32-bit D-register is commanded to store the data present in the latest 4 bytes of the message.
