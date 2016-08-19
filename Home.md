@@ -14,7 +14,7 @@ The tuning is also achievable via a serial interface.
 Both tunings (manual and via the serial interface) are managed by an Arduino UNO R3.
 The MCU of the Arduino communicates with the FPGA via an SPI bus (Serial Peripheral Interface).
 
-The FPGA logics is designed in VHDL ([ISE Webpack Design Software from Xilinx](http://www.xilinx.com/products/design-tools/ise-design-suite/ise-webpack.html)). The MCU is programmed in C++ ([Arduino IDE](https://www.arduino.cc/en/Guide/Environment)).
+The FPGA logic is designed in VHDL ([ISE Webpack Design Software from Xilinx](http://www.xilinx.com/products/design-tools/ise-design-suite/ise-webpack.html)). The MCU is programmed in C++ ([Arduino IDE](https://www.arduino.cc/en/Guide/Environment)).
 
 ## General architecture
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/GlobalBlockDiagram.png" width="300">
@@ -23,7 +23,7 @@ The FPGA logics is designed in VHDL ([ISE Webpack Design Software from Xilinx](h
 MultiClocks is made of 4 subassemblies:
 - The FPGA module ([Numato MIMAS](http://numato.com/mimas-spartan-6-fpga-development-board/)) that mainly implements 8 counters
 - The MCU module ([Arduino UNO](http://www.ebay.com/itm/NEW-UNO-R3-ATmega328P-CH340-Mini-USB-Board-for-Compatible-Arduino-/311155383820)) that implements the HMI software
-- A [2x16 LCD](http://www.ebay.com/itm/10pcs-1602-16x2-Character-LCD-Display-Module-HD44780-Controller-Blue-Blacklight-/261809108349) that displays the current settings of the selected clock channel
+- A [2x16 character LCD](http://www.ebay.com/itm/10pcs-1602-16x2-Character-LCD-Display-Module-HD44780-Controller-Blue-Blacklight-/261809108349) that displays the current settings of the selected clock channel
 - A [rotary encoder](http://www.ebay.com/itm/Hot-10pcs-12mm-Rotary-Encoder-Push-Button-Switch-Keyswitch-Electronic-Components-/151753076315) that permits to navigate the settings menu
 
-It can be noted that the total BoM (Bill of Materials) amount is of 36 US$
+It can be noted that the total bill of materials is of 36 US$
