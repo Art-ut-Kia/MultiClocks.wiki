@@ -1,7 +1,8 @@
 # general
+FPGA logics is organized as 8 clock generators channels plus an SPI interface:
+
 ![FPGA logics](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/FPGA_Logics.png)
 
-FPGA logics is organized as 8 clock generators channels plus an SPI interface.
 Each clock generator channel is made of:
 - One 32-bit counter that counts from 0 to N-1 (N is tunable from 2 to 2^32-1
 - One 32-bit comparator that outputs a logical "1" while its "Cnt" input is lower than its "M" input. The output is further clocked with a D-register.
