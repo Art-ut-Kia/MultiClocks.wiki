@@ -20,8 +20,4 @@ An operational typical value for "N" is 1 million to generate a 100Hz clock. But
 
 Resulting chronogram:
 
-<img src="https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png" width = 1024>
-
-https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png
-
-[[https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png|alt=chronogram]]
+![chronogram](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/clock32Chronogram.png)
