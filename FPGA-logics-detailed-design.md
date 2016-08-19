@@ -24,4 +24,4 @@ Resulting chronogram:
 
 https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png
 
-[[https://github.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png|alt=chronogram]]
+[[https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png|alt=chronogram]]
