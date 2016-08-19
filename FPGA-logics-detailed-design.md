@@ -15,4 +15,5 @@ It can be easily paralleled with the [VHDL code](https://github.com/Art-ut-Kia/M
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/count32_vhdl_core.png">
 
 ## validation test
-<img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/clock32Chronogram.png">
+
+[https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png](full screen)
