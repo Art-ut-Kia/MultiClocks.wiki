@@ -19,6 +19,4 @@ The test bench for the 32-bit counter only contains a clock generator. The insta
 An operational typical value for "N" is 1 million to generate a 100Hz clock. But such a value cannot be reasonably simulated.
 
 Resulting chronogram:
-<img src="https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png">
-
-[https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png](full screen)
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png" width = 1024>
