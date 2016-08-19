@@ -14,7 +14,7 @@ The tunings are also achievable with a serial interface.
 Both tunings (manual and via the serial interface) are managed by an Arduino UNO R3.
 The MCU of the Arduino communicates with the FPGA via an SPI bus (Serial Peripheral Interface).
 
-The FPGA logics is designed in VHDL. The MCU is programmed in C++ (Arduino IDE).
+The FPGA logics is designed in VHDL ([ISE Webpack Design Software from Xilinx](http://www.xilinx.com/products/design-tools/ise-design-suite/ise-webpack.html)). The MCU is programmed in C++ ([Arduino IDE](https://www.arduino.cc/en/Guide/Environment)).
 
 ## General architecture
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/GlobalBlockDiagram.png" width="300">
