@@ -15,5 +15,8 @@ It can be easily paralleled with the [VHDL code](https://github.com/Art-ut-Kia/M
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/count32_vhdl_core.png">
 
 ## validation test
+The test bench for the 32-bit counter only contains a clock generator. The instance of the UUT (unit under tests) is parametrized with an "N" value of 16 (0xf in hexadecimal). This permits to generate a chronogram that can be read on a screen.
+An operational typical value for "N" is 1 million to generate a 100Hz clock. But such a value cannot be reasonably simulated.
 
-[https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png](full screen)
+Resulting chronogram:
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/clock32Chronogram.png">
