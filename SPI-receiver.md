@@ -10,8 +10,7 @@ The parallel output is splitted into two buses:
 - a 8-bit wide "control" bus ; and
 - a 32-bit wide "data" bus.
 
-### INTERFACE:
-
+### INTERFACE
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/SpiRx40_Entity.png" width="200">
 
 The SPI signals are limited to the clock (SCK) and the slave input (MOSI). The slave output is not implemented (receive function only). The "slave select" (SS) is not used at the level (will be used downstream).
@@ -20,11 +19,10 @@ The parallel output is splitted into the two above said buses:
 - ctrlout[7..0]
 - dataout[7..0]
 
-### OPERATION:
-
-This unit is strictly made of a sole shift register clocked by the SPI clock (SCK) (see complete ![VHDL code](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Source-Files/SpiRx40.vhd) ):
+### OPERATION
+This unit (see complete [VHDL code](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Source-Files/SpiRx40.vhd)) is strictly made of a sole shift register clocked by the SPI clock (SCK):
 
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/SpiRx40_Vhdl_Core.png" width="300">
 
-### VALIDATION:
+### VALIDATION
 
