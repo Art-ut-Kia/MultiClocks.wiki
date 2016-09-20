@@ -4,7 +4,7 @@ The FPGA logic is made of 8 clock generators associated with an SPI bus receiver
 ![FPGA logics](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/FPGA_Logics.png)
 
 Each clock generator is made of:
-- One 32-bit counter that counts from 0 to N-1 (N is tunable from 2 to 2^32
+- One 32-bit counter that counts from 0 to N-1 (N is tunable from 2 to 2^32)
 - One 32-bit comparator that outputs a logical "1" as long as its "Cnt" input is lower or equal to its "M" input. The output is further clocked with a D flip-flop.
 - Two 32-bit D flip-flops that store the values of "N" and "M".
 
