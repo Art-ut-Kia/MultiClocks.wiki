@@ -24,5 +24,5 @@ One can notice some complementary gates:
 ![decoder detail](https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/DecoderDetail.png)
 
 The 3-input AND gate is intended to complement the 5=>32 decoder to ensure that only the 32 first codes are decoded.
-A dedicated D latch, writable at address #31, is used to enable or disable counters. This permits to start counters all togather after having configured them.
+A dedicated D latch, writable at address #31, is used to enable or disable counters. This permits to start counters all together after having configured them.
 Last, another (2-input) AND gate permit to deactivate the above mechanism (used for debug).
