@@ -1,5 +1,5 @@
 # general
-The FPGA logic is made of 8 clock generators associated with an SPI bus receiver:
+The FPGA logic is made of 10 clock generators associated with an SPI bus receiver:
 
 ![FPGA logics](https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/FPGA_Logics.png)
 
