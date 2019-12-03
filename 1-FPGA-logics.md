@@ -10,7 +10,7 @@ Each clock generator is made of:
 
 The SPI receiver is made of:
 - a 40-bit shift register (the shift occurs at each rising edge of SCK signal);
-- a 4 toward 16 decoder.
+- a 5 toward 32 decoder.
 
 Each time a message reception is complete (i.e. on the rising edge of the SS signal), the 5 LSBs of the 1st byte are decoded to generate the 20 exclusive signals that act as enable inputs for the 32-bit D flip-flops.
 The effect is that the relevant D flip-flop is triggered to store the data present in the latest 4 bytes of the message.
