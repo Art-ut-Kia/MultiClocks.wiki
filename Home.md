@@ -10,9 +10,7 @@ The counters that generate the signals are 32-bit wide.
 The slowest frequency that is achievable is therefore 100MHz/2^32 = 0.023Hz (period = 43 seconds).
 The fastest is 50MHz.
 
-The user interface for tuning the signals characteristics (period & duty-cycle) is based on a 2x16 character LCD associated with a rotary encoder.
-The tuning is also achievable via a serial interface.
-Both tunings (manual and via the serial interface) are managed by an Arduino UNO R3.
+The user interface (UI) for tuning the signals characteristics (period & duty-cycle) is based on a 2x16 character LCD associated with a rotary encoder. UI is managed by an Arduino UNO R3.
 The MCU of the Arduino communicates with the FPGA via an SPI bus (Serial Peripheral Interface).
 
 The FPGA logic is designed in VHDL ([ISE Webpack Design Software from Xilinx](http://www.xilinx.com/products/design-tools/ise-design-suite/ise-webpack.html)). The MCU is programmed in C++ ([Arduino IDE](https://www.arduino.cc/en/Guide/Environment)).
@@ -23,7 +21,7 @@ The FPGA logic is designed in VHDL ([ISE Webpack Design Software from Xilinx](ht
 
 MultiClocks is made of 4 subassemblies:
 - The FPGA module ([Numato MIMAS](http://numato.com/mimas-spartan-6-fpga-development-board/)) that mainly implements 8 counters
-- The MCU module ([Arduino UNO](http://www.ebay.com/itm/NEW-UNO-R3-ATmega328P-CH340-Mini-USB-Board-for-Compatible-Arduino-/311155383820)) that runs the HMI software
+- The MCU module ([Arduino UNO](http://www.ebay.com/itm/NEW-UNO-R3-ATmega328P-CH340-Mini-USB-Board-for-Compatible-Arduino-/311155383820)) that runs the UI software
 - A [2x16 character LCD](http://www.ebay.com/itm/10pcs-1602-16x2-Character-LCD-Display-Module-HD44780-Controller-Blue-Blacklight-/261809108349) that displays the current settings of the presently selected clock
 - A [rotary encoder](http://www.ebay.com/itm/Hot-10pcs-12mm-Rotary-Encoder-Push-Button-Switch-Keyswitch-Electronic-Components-/151753076315) that permits to navigate the settings menu
 
