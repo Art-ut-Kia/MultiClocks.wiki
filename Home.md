@@ -1,6 +1,6 @@
 # MultiClocks: explanations
 
-This generator produces eight rectangular logical signals. Each signal has two of its characteristics tunable:
+This generator produces ten rectangular logical signals. Each signal has two of its characteristics tunable:
 * Its frequency; and
 * The duration of its high level state.
 
