@@ -20,9 +20,9 @@ The FPGA logic is designed in VHDL ([ISE Webpack Design Software from Xilinx](ht
 <img src="https://github.com/Art-ut-Kia/MultiClocks/blob/master/Wiki-Illustrations/Components.png" width="360">
 
 MultiClocks is made of 4 subassemblies:
-- The FPGA module ([Numato MIMAS](http://numato.com/mimas-spartan-6-fpga-development-board/)) that mainly implements 8 counters
+- The FPGA module ([Numato MIMAS](http://numato.com/mimas-spartan-6-fpga-development-board/)) that mainly implements 10 counters
 - The MCU module ([Arduino UNO](http://www.ebay.com/itm/NEW-UNO-R3-ATmega328P-CH340-Mini-USB-Board-for-Compatible-Arduino-/311155383820)) that runs the UI software
 - A [2x16 character LCD](http://www.ebay.com/itm/10pcs-1602-16x2-Character-LCD-Display-Module-HD44780-Controller-Blue-Blacklight-/261809108349) that displays the current settings of the presently selected clock
 - A [rotary encoder](http://www.ebay.com/itm/Hot-10pcs-12mm-Rotary-Encoder-Push-Button-Switch-Keyswitch-Electronic-Components-/151753076315) that permits to navigate the settings menu
 
-It can be noted that the total bill of materials is of 36 US$
+The price of the overall BoM is about 36 US$
