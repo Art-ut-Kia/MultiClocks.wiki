@@ -17,7 +17,7 @@ The effect is that the relevant D flip-flop is triggered to store the data prese
 
 The [top level Xilinx ISE schematic](https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/FpgaMainNode.png) of the FPGA logic is very close from the above principle block-diagram:
 
-![Xilinx top schematic](https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/FpgaMainNode.tif)
+![Xilinx top schematic](https://raw.githubusercontent.com/Art-ut-Kia/MultiClocks/master/Wiki-Illustrations/FpgaMainNode.png)
 
 One can notice some complementary gates:
 
