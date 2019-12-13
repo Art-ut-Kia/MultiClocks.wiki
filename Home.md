@@ -10,7 +10,7 @@ The counters that generate the signals are 32-bit wide.
 The slowest frequency that is achievable is therefore 100MHz/2^32 = 0.023Hz (period = 43 seconds).
 The fastest is 50MHz.
 
-The user interface (UI) for tuning the signals characteristics (period & duty-cycle) is based on a 2x16 character LCD associated with a rotary encoder. UI is managed by an Arduino UNO R3.
+The [user interface](https://github.com/Art-ut-Kia/MultiClocks/wiki/2-User-Interface-(MCU-software)) (UI) for tuning the signals characteristics (period & duty-cycle) is based on a 2x16 character LCD associated with a rotary encoder. UI is managed by an Arduino UNO R3.
 The MCU of the Arduino communicates with the FPGA via an SPI bus (Serial Peripheral Interface).
 
 The FPGA logic is designed in VHDL ([ISE Webpack Design Software from Xilinx](http://www.xilinx.com/products/design-tools/ise-design-suite/ise-webpack.html)). The MCU is programmed in C++ ([Arduino IDE](https://www.arduino.cc/en/Guide/Environment)).
