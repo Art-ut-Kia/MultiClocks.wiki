@@ -1,6 +1,6 @@
 # Mockup
 
-The HMI can be tested online on [tinkercad](https://www.tinkercad.com/things/eosK6kxzRrX-lcdrotaryencoder-driven-menus-arduino-hmi).
+The HMI can be tested online on [tinkercad/circuits](https://www.tinkercad.com/things/eosK6kxzRrX-lcdrotaryencoder-driven-menus-arduino-hmi).
 
 **Note**: launch the simulation via the "**> simulate**" link located bottom left from the diagram
 
