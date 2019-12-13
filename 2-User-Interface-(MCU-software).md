@@ -1,4 +1,4 @@
-# mockup
+# Mockup
 
 The HMI can be tested online on [tinkercad](https://www.tinkercad.com/things/eosK6kxzRrX-lcdrotaryencoder-driven-menus-arduino-hmi).
 
